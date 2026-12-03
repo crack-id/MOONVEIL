@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moonviel | Luxury Parfume</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Flowbite -->
+     <script src="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.js"></script>
+
+     <!-- Google Fonts-->
+      <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+      <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #F8F5F0;
+        }
+
+        h1, h2, h3{
+            font-family: 'Playfair Display', serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .product-card {
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .hero-image {
+            filter:brightness(75%)
+        }
+      </style>
+</head>
+
+<body>
+
+    <!--NAVBAR-->
+
+<nav class="bg-[#30231F] Ffixed w-full z-50 top-0 left-0 shadow-lg">
+    
+        <div class="max-w-screen-x1 flex flex-warp items-center justify-between mx-auto p-4">
+
+            <a href="#home" class="flex items-center space-x-3">
+            <span class="text-3xl text-[#E8D6C0]">☾</span>
+            <span class="text-2xl font-semibold text-white tracking-widest">
+                MOONVEIL
+            </span>
+            </a>
+
+            <button data-collapse-toggle="navbar-menu"
+            type="button"
+            class="inline-flex items-center p-2 2-10 h-10 justify-center text-white rounded-lg md:hidden"
+            aria-controls="navbar-menu"
+            aria-expanded="false">
+
+            <svg class="w-6 h-6" fill="none" stroke="currentColor"
+                viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-width="2"
+                    d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+        </button>
+         
+        <div class="hidden w-full md:block md:w-auto" id="navbar-menu">
+            <ul class="flex flex-col md:flex-row md:space-x-8 mt-4 md:mt-0 text-white">
+
+                <li><a href="#home" class="block py-2 hover:text-[#D7BFA5]">Home</a></li>
+
+                <li><a href="#products" class="block py-2 hover:text-[#D7BFA5]">Products</a></li>
+
+                <li><a href="#about" class="block py-2 hover:text-[#D7BFA5]">About</a></li>
+
+                <li><a href="#contact" class="block py-2 hover:text-[#D7BFA5]">Contact</a></li>
+
+            </ul>
+        </div>
+        </div>
+</nav>
+    
+
+<!--Carausel/Hero-->
+<section id="home" class="pt-20">
+    <div id="default-carousel" class="relative w-full" data-carousel="slide">
+
+        <div class="relative h-[550px] overflow-hidden">
+
+
+            <!--Slide 1-->
+            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=1600"
+                    class="absolute w-full h-full object-cover hero-image"
+                    alt="Luxury perfume">
+
+                <div class="absolute inset-0 flex items-center justify-center text-center">
+                    <div class="text-white px-5">
+                        <p class="tracking-[6px] text-sm mb-5">DISCOVER YOUR SIGNATURE SCENT</p>
+                        <h1 class="text-5xl md:text-7xl font-semibold mb-6">Elegance in Every Drop</h1>
+                        <p class="mb-8 text-sm md:text-lg">Discover the fragrance that defines you.</p>
+                        <a href="#products" class="bg-[#E8D6C0] text-[#30231F] px-8 py-3 rounded-full hover:bg-white transition">
+                            Explore Collection
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!--Slide 2-->
+
+            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=1600"
+                    class="absolute w-full h-full object-cover hero-image"
+                    alt="Perfume collection">
+
+                <div class="absolute inset-0 flex items-center justify-center text-center">
+                    <div class="text-white px-5">
+                        <p class="tracking-[6px] text-sm mb-5">LUXURY COLLECTION</p>
+                        <h1 class="text-5xl md:text-7xl mb-6">A Scent to Remember</h1>
+                        <p class="mb-8">Make every moment unforgettable.</p>
+                        <a href="#products" class="bg-[#E8D6C0] text-[#30231F] px-8 py-3 rounded-full">
+                            Shop Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+
+            <!---Slide 3-->
+
+            <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=1600"
+                    class="absolute w-full h-full object-cover hero-image"
+                    alt="Premium fragrance">
+
+                <div class="absolute inset-0 flex items-center justify-center text-center">
+                    <div class="text-white px-5">
+                        <p class="tracking-[6px] text-sm mb-5">THE ART OF FRAGRANCE</p>
+                        <h1 class="text-5xl md:text-7xl mb-6">Your Story, Your Scent</h1>
+                        <p class="mb-8">Let your fragrance speak for you.</p>
+                        <a href="#about" class="bg-[#E8D6C0] text-[#30231F] px-8 py-3 rounded-full">
+                            Discover Us
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!---Indicator-->
+        <div class="absolute z-30 flex-translate-x-1/2 bottom-5 left-1/2 space-x-3">
+            <button type="button" class="w-3 h-3 rounded-full bg-white" data-carousel-slide-to="0"></button>
+            <button type="button" class="w-3 h-3 rounded-full bg-white" data-carousel-slide-to="1"></button>
+            <button type="button" class="w-3 h-3 rounded-full bg-white" data-carousel-slide-to="2"></button>
+        </div>
+
+        <!---Controls-->
+        <button type="button" class="absolute top-0 left-0 z-30 flex items-center h-full px-5 text-white" data-carousel-prev>
+            <span class="text-4xl">&#10094;</span>
+        </button>
+
+        <button type="button" class="absolute top-0 left-0 z-30 flex items-center h-full px-5 text-white" data-carousel-prev>
+            <span class="text-4xl">&#10095;</span>
+        </button>
+    </div>
+    
+</section>
+    
+
+<!--Produk-->
+<section id="products" class="py-24 px-6">
+    <div class="max-w-7xl mx-auto">
+
+        <div class="text-center mb-16">
+            <p class="text-[#A18468] tracking-[5px] text-sm mb-3">OUR COLLECTION</p>
+            <h2 class="text-4xl md:text-5xl text-[#30231F]">Featured Fragrances</h2>
+            <p class="text-gray-500 mt-4">Find your perfect scent with MoonVeil.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+
+            <!-- Product 1 -->
+            <div class="product-card bg-white rounded-xl overflow-hidden shadow-md">
+                <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=600"
+                    class="w-full h-80 object-cover" alt="Midnight Rose">
+                <div class="p-6 text-center">
+                    <h3 class="text-2xl text-[#30231F]">Midnight Rose</h3>
+                    <p class="text-gray-500 text-sm my-3">Floral & Romantic</p>
+                    <p class="text-[#A18468] font-semibold text-lg">Rp 350.000</p>
+                    <button class="mt-5 bg-[#30231F] text-white px-7 py-2 rounded-full hover:bg-[#745344]">
+                        View Details
+                    </button>
+                </div>
+            </div> 
+
+
+            <!-- Product 2 -->
+            <div class="product-card bg-white rounded-xl overflow-hidden shadow-md">
+                <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=600"
+                    class="w-full h-80 object-cover" alt="Golden Aura">
+                <div class="p-6 text-center">
+                    <h3 class="text-2xl text-[#30231F]">Golden Aura</h3>
+                    <p class="text-gray-500 text-sm my-3">Woody & Warm</p>
+                    <p class="text-[#A18468] font-semibold text-lg">Rp 420.000</p>
+                    <button class="mt-5 bg-[#30231F] text-white px-7 py-2 rounded-full hover:bg-[#745344]">
+                        View Details
+                    </button>
+                </div>
+            </div>
+
+
+            <!-- Product 3 -->
+            <div class="product-card bg-white rounded-xl overflow-hidden shadow-md">
+                <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=600"
+                    class="w-full h-80 object-cover" alt="Velvet Bloom">
+                <div class="p-6 text-center">
+                    <h3 class="text-2xl text-[#30231F]">Velvet Bloom</h3>
+                    <p class="text-gray-500 text-sm my-3">Sweet & Elegant</p>
+                    <p class="text-[#A18468] font-semibold text-lg">Rp 380.000</p>
+                    <button class="mt-5 bg-[#30231F] text-white px-7 py-2 rounded-full hover:bg-[#745344]">
+                        View Details
+                    </button>
+                </div>
+            </div>
+        </div>
+</section>
+
+
+<!--About-->
+<section id="about" class="bg-[#E9DED1] py-24 px-6">
+
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-14 items-center">
+
+        <div>
+            <img src="https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?w=900"
+                class="w-full h-[450px] object-cover rounded-xl shadow-lg"
+                alt="MoonVeil perfume">
+        </div>
+
+
+        <div>
+            <p class="text-[#A18468] tracking-[5px] text-sm mb-4">ABOUT MOONVEIL</p>
+
+            <h2 class="text-4xl md:text-5xl text-[#30231F] mb-7">
+                The Art of Timeless Fragrance
+            </h2>
+
+            <p class="text-gray-700 leading-8 mb-5">
+                MoonVeil is a fragrance brand created to bring elegance
+                and confidence into everyday life. We believe that
+                every scent has its own story and every person deserves
+                a fragrance that represents their personality.
+            </p>
+
+            <p class="text-gray-700 leading-8 mb-8">
+                Through carefully selected fragrance inspirations,
+                MoonVeil creates memorable scents that accompany
+                you through every special moment.
+            </p>
+
+            <a href="#contact"
+                class="inline-block bg-[#30231F] text-white px-8 py-3 rounded-full hover:bg-[#745344] transition">
+                Contact Us
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+
+<footer id="contact" class="bg-[#30231F] text-white pt-16 pb-8 px-6">
+
+    <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-12">
+
+        <!-- Brand -->
+        <div>
+            <h2 class="text-3xl text-[#E8D6C0] tracking-widest mb-5">
+                ☾ MOONVEIL
+            </h2>
+
+            <p class="text-gray-300 leading-7 text-sm">
+                Discover your identity through fragrance.
+                Make every moment unforgettable with MoonVeil.
+            </p>
+        </div>
+
+
+        <!--Quick Links-->
+
+        <div>
+            <h3 class="text-2xl mb-5">Quick Links</h3>
+
+            <ul class="space-y-3 text-gray-300 text-sm">
+                <li><a href="#home" class="hover:text-[#E8D6C0]">Home</a></li>
+                <li><a href="#products" class="hover:text-[#E8D6C0]">Products</a></li>
+                <li><a href="#about" class="hover:text-[#E8D6C0]">About Us</a></li>
+                <li><a href="#contact" class="hover:text-[#E8D6C0]">Contact</a></li>
+            </ul>
+        </div>
+
+
+        <!--Contact-->
+        <div>
+            <h3 class="text-2xl mb-5">Cntact Us</h3>
+
+            <p class="text-gray-300 text-sm mb-3">
+                Email: moonveli@gmail.com
+            </p>
+
+            <p class="text-gray-300 text-sm mb-3">
+                instagram: @moonveil.parfum
+            </p>
+
+            <p class="text-gray-300 text-sm mb-3">
+               Indonesia
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="border-t border-gray-600 mt-12 pt-7 text-center">
+        <p class="text-gray-400 text-sm">
+            © 2026 MoonVeil. All Rights Reserved
+        </p>
+    </div>
+
+</footer>
+
+</body>
+</html>
